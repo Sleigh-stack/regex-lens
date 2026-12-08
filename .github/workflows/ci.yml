@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: node --test (${{ matrix.os }}, node ${{ matrix.node }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: ["22.x", "24.x"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Run the suite
+        run: node --test "test/**/*.test.ts"
+      - name: Explain a pattern
+        run: node src/cli.ts "^(ab|c)+[0-9]{2,3}$" --test abc123
+      - name: Draw a pattern
+        run: node src/cli.ts "^([a-z]+)@(\w+)$" --svg diagram.svg --quiet
+      - name: A failing test string must exit 3
+        shell: bash
+        run: |
+          node src/cli.ts "^\d+$" --test abc --quiet || test $? -eq 3

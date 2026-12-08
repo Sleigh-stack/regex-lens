@@ -1,0 +1,40 @@
+{
+  "name": "regex-lens",
+  "version": "1.0.0",
+  "description": "Explain what a regular expression actually matches, test it against strings, and draw its structure.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Vedant <email2vedantk@gmail.com>",
+  "homepage": "https://github.com/Sleigh-stack/regex-lens",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sleigh-stack/regex-lens.git"
+  },
+  "keywords": [
+    "regex",
+    "regular-expressions",
+    "parser",
+    "ast",
+    "developer-tools",
+    "visualisation"
+  ],
+  "bin": {
+    "regex-lens": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/parse.ts",
+    "./explain": "./src/explain.ts",
+    "./match": "./src/match.ts",
+    "./svg": "./src/svg.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "demo": "node src/cli.ts \"^(ab|c)+[0-9]{2,3}$\" --test abc123 --test x12"
+  }
+}

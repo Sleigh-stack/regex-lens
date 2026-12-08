@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 502 182" width="502" height="182" role="img" aria-label="/^([a-z]+)@(\w+)$/">
+  <rect width="100%" height="100%" fill="#0b0b12"/>
+  <text x="24" y="34" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#f3e8ff">/^([a-z]+)@(\w+)$/</text>
+<rect x="24" y="84" width="86" height="30" rx="7" fill="#171426" stroke="#4c3d75"/>
+<text x="67" y="103" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#e9e2f7" text-anchor="middle">start ^</text>
+<rect x="124" y="56" width="98" height="82" rx="10" fill="none" stroke="#c084fc" stroke-dasharray="0"/>
+<text x="132" y="72" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#c084fc" text-anchor="start">group 1</text>
+<rect x="138" y="98" width="70" height="30" rx="7" fill="#171426" stroke="#4c3d75"/>
+<text x="173" y="117" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#e9e2f7" text-anchor="middle">[a-z]</text>
+<text x="140" y="92" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#f0abfc" text-anchor="start">+</text>
+<line x1="138" y1="96" x2="208" y2="96" stroke="#a855f7" stroke-width="1.5"/>
+<rect x="236" y="84" width="54" height="30" rx="7" fill="#171426" stroke="#4c3d75"/>
+<text x="263" y="103" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#e9e2f7" text-anchor="middle">&quot;@&quot;</text>
+<rect x="304" y="56" width="90" height="82" rx="10" fill="none" stroke="#c084fc" stroke-dasharray="0"/>
+<text x="312" y="72" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#c084fc" text-anchor="start">group 2</text>
+<rect x="318" y="98" width="62" height="30" rx="7" fill="#171426" stroke="#4c3d75"/>
+<text x="349" y="117" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#e9e2f7" text-anchor="middle">[\w]</text>
+<text x="320" y="92" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#f0abfc" text-anchor="start">+</text>
+<line x1="318" y1="96" x2="380" y2="96" stroke="#a855f7" stroke-width="1.5"/>
+<rect x="408" y="84" width="70" height="30" rx="7" fill="#171426" stroke="#4c3d75"/>
+<text x="443" y="103" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#e9e2f7" text-anchor="middle">end $</text>
+</svg>
